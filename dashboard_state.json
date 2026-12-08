@@ -11540,94 +11540,44 @@
   "live_quotes": {
     "2303": {
       "price": 88.6,
-      "updated_at": "13:24:57"
+      "updated_at": "13:30:00"
     },
     "1802": {
-      "price": 58.7,
-      "updated_at": "13:24:57"
+      "price": 58.6,
+      "updated_at": "13:30:00"
     },
     "2409": {
-      "price": 24.8,
-      "updated_at": "13:24:57"
+      "price": 24.85,
+      "updated_at": "13:30:00"
     },
     "2344": {
-      "price": 111,
-      "updated_at": "13:24:57"
+      "price": 110.5,
+      "updated_at": "13:30:00"
     },
     "2355": {
-      "price": 67.4,
-      "updated_at": "13:24:57"
+      "price": 67.3,
+      "updated_at": "13:30:00"
     },
     "3105": {
       "price": 578,
-      "updated_at": "10:29:56"
+      "updated_at": "13:30:00"
     },
     "3481": {
       "price": 34.25,
-      "updated_at": "13:24:57"
+      "updated_at": "13:30:00"
     },
     "1303": {
-      "price": 233.5,
-      "updated_at": "13:24:57"
+      "price": 233,
+      "updated_at": "13:30:00"
     },
     "1815": {
       "price": 114,
-      "updated_at": "13:24:57"
+      "updated_at": "13:30:00"
     }
   },
   "total_signals": 9,
   "last_analysis_minute_bucket": "2026-12-08 13:24:57",
-  "open_positions": [
-    {
-      "id": "2026-12-08_2344_115357",
-      "symbol": "2344",
-      "name": "華邦電",
-      "signal": "SHORT",
-      "direction": "放空",
-      "strategy": "",
-      "strategy_name": "VWAP 動能突破 + EMA 快慢線動能",
-      "strategy_votes": [
-        {
-          "key": "vwap_momentum",
-          "name": "VWAP 動能突破",
-          "reason": "跌回 VWAP 與 EMA20 下方，量能確認",
-          "age": 0,
-          "bar_hm": "11:52"
-        },
-        {
-          "key": "ema_momentum",
-          "name": "EMA 快慢線動能",
-          "reason": "EMA9 下穿 EMA20 且位於 VWAP 下方",
-          "age": 0,
-          "bar_hm": "11:52"
-        }
-      ],
-      "entry_price": 110.5,
-      "stop_loss": 112.0,
-      "take_profit": 107.5,
-      "shares": 1000,
-      "entry_time": "11:53:57",
-      "entry_bar_hm": "11:52",
-      "status": "open",
-      "reason": "VWAP 動能突破：跌回 VWAP 與 EMA20 下方，量能確認；EMA9 下穿 EMA20 且位於 VWAP 下方",
-      "expected_net_win": 2747.0,
-      "expected_net_loss": 1755.0,
-      "expected_cost": 253.0,
-      "net_rr": 1.57,
-      "risk_dist": 1.5,
-      "risk_pct": 1.357,
-      "plan_rr": 2.0,
-      "stop_basis": "結構",
-      "be_trigger_r": 1.6,
-      "trail_gap_r": 1.0,
-      "lock_dist": 0.5,
-      "signal_bar_hm": "11:52",
-      "position_value": 110500.0,
-      "current_stop": 112.0,
-      "stop_moved": false,
-      "mfe_pct": 1.81
-    }
-  ],
+  "open_positions": [],
   "strategy_trades": [
     {
       "id": "2026-12-08_2409_100856",
@@ -12093,7 +12043,7 @@
       "shares": 1000,
       "entry_time": "11:53:57",
       "entry_bar_hm": "11:52",
-      "status": "open",
+      "status": "closed",
       "reason": "VWAP 動能突破：跌回 VWAP 與 EMA20 下方，量能確認；EMA9 下穿 EMA20 且位於 VWAP 下方",
       "expected_net_win": 2747.0,
       "expected_net_loss": 1755.0,
@@ -12107,7 +12057,20 @@
       "trail_gap_r": 1.0,
       "lock_dist": 0.5,
       "signal_bar_hm": "11:52",
-      "position_value": 110500.0
+      "position_value": 110500.0,
+      "current_stop": 112.0,
+      "stop_moved": false,
+      "mfe_pct": 1.81,
+      "exit_price": 110.5,
+      "exit_time": "13:25:00",
+      "exit_reason": "forced_close",
+      "pnl_gross": -0.0,
+      "cost_amount": 254.0,
+      "pnl_amount": -254.0,
+      "result": "loss",
+      "price_source": "bar_13:24_close",
+      "mae_pct": 0.905,
+      "final_stop": 112.0
     },
     {
       "id": "2026-12-08_1815_122057",
@@ -89593,75 +89556,7 @@
             }
           ]
         },
-        "open_positions": [
-          {
-            "id": "2026-12-08_strategy_2_3481_124857_4",
-            "symbol": "3481",
-            "name": "群創",
-            "signal": "BUY",
-            "direction": "做多",
-            "strategy": "strategy_2",
-            "strategy_name": "EMA 回檔 + KD 趨勢確認",
-            "strategy_votes": [
-              {
-                "key": "ema_pullback",
-                "name": "EMA 趨勢回檔",
-                "reason": "多頭排列中回測 EMA9 後收復",
-                "age": 0,
-                "bar_hm": "12:47"
-              },
-              {
-                "key": "stochastic_trend",
-                "name": "KD 順勢交叉",
-                "reason": "KD 向上交叉並符合多頭趨勢",
-                "age": 0,
-                "bar_hm": "12:47"
-              }
-            ],
-            "entry_price": 34.2,
-            "stop_loss": 33.9,
-            "take_profit": 34.7,
-            "shares": 5000,
-            "entry_time": "12:48:57",
-            "entry_bar_hm": "12:47",
-            "status": "open",
-            "reason": "EMA 回檔 + KD 趨勢確認：多頭排列中回測 EMA9 後收復；KD 向上交叉並符合多頭趨勢",
-            "expected_net_win": 2102.0,
-            "expected_net_loss": 1890.0,
-            "expected_cost": 398.0,
-            "net_rr": 1.11,
-            "risk_dist": 0.3,
-            "risk_pct": 0.877,
-            "plan_rr": 1.67,
-            "stop_basis": "最小幅度；停利收斂至當日極值",
-            "be_trigger_r": 1.6,
-            "trail_gap_r": 1.0,
-            "lock_dist": 0.15,
-            "signal_bar_hm": "12:47",
-            "experiment_mode": "strategy_2",
-            "experiment_name": "EMA 回檔 + KD 趨勢確認",
-            "experiment_config": {
-              "name": "EMA 回檔 + KD 趨勢確認",
-              "indicators": [
-                "ema_pullback",
-                "stochastic_trend"
-              ],
-              "settings": {
-                "volume_multiple": 1.2,
-                "stop_atr": 1.5,
-                "target_atr": 1.8,
-                "min_net_rr": 1.0,
-                "min_target_cost_multiple": 3.0,
-                "sizing_mode": "fixed_risk",
-                "risk_per_trade": 2000.0,
-                "position_amount": 200000.0,
-                "fixed_shares": 1000,
-                "max_position_value": 700000.0
-              }
-            },
-            "position_value": 171000.0
-          }
-        ],
+        "open_positions": [],
         "trades": [
           {
             "id": "2026-12-08_strategy_2_3481_105056_1",
@@ -89927,7 +89822,7 @@
             "shares": 5000,
             "entry_time": "12:48:57",
             "entry_bar_hm": "12:47",
-            "status": "open",
+            "status": "closed",
             "reason": "EMA 回檔 + KD 趨勢確認：多頭排列中回測 EMA9 後收復；KD 向上交叉並符合多頭趨勢",
             "expected_net_win": 2102.0,
             "expected_net_loss": 1890.0,
@@ -89962,7 +89857,18 @@
                 "max_position_value": 700000.0
               }
             },
-            "position_value": 171000.0
+            "position_value": 171000.0,
+            "exit_price": 34.25,
+            "exit_time": "13:25:00",
+            "exit_reason": "forced_close",
+            "pnl_gross": 250.0,
+            "cost_amount": 393.0,
+            "pnl_amount": -143.0,
+            "result": "loss",
+            "price_source": "bar_13:24_close",
+            "mfe_pct": 0.731,
+            "mae_pct": 0.146,
+            "final_stop": 33.9
           }
         ],
         "analysis_log": [
@@ -172979,11 +172885,11 @@
         ],
         "summary": {
           "entries": 4,
-          "closed": 3,
+          "closed": 4,
           "wins": 0,
           "win_rate": 0.0,
-          "net_pnl": -4664.0,
-          "cost": 964.0
+          "net_pnl": -4807.0,
+          "cost": 1357.0
         }
       },
       "strategy_3": {
@@ -173090,142 +172996,7 @@
             }
           ]
         },
-        "open_positions": [
-          {
-            "id": "2026-12-08_strategy_3_1815_124957_4",
-            "symbol": "1815",
-            "name": "富喬",
-            "signal": "BUY",
-            "direction": "做多",
-            "strategy": "strategy_3",
-            "strategy_name": "開盤區間 + 區間突破",
-            "strategy_votes": [
-              {
-                "key": "orb_breakout",
-                "name": "開盤區間突破",
-                "reason": "突破前15根開盤區間高點",
-                "age": 0,
-                "bar_hm": "12:48"
-              },
-              {
-                "key": "range_breakout",
-                "name": "區間高低突破",
-                "reason": "放量突破前20根區間高點",
-                "age": 0,
-                "bar_hm": "12:48"
-              }
-            ],
-            "entry_price": 114.0,
-            "stop_loss": 112.5,
-            "take_profit": 116.5,
-            "shares": 1000,
-            "entry_time": "12:49:57",
-            "entry_bar_hm": "12:48",
-            "status": "open",
-            "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
-            "expected_net_win": 2233.0,
-            "expected_net_loss": 1759.0,
-            "expected_cost": 267.0,
-            "net_rr": 1.27,
-            "risk_dist": 1.5,
-            "risk_pct": 1.316,
-            "plan_rr": 1.67,
-            "stop_basis": "結構；停利收斂至當日極值",
-            "be_trigger_r": 1.6,
-            "trail_gap_r": 1.0,
-            "lock_dist": 0.5,
-            "signal_bar_hm": "12:48",
-            "experiment_mode": "strategy_3",
-            "experiment_name": "開盤區間 + 區間突破",
-            "experiment_config": {
-              "name": "開盤區間 + 區間突破",
-              "indicators": [
-                "orb_breakout",
-                "range_breakout"
-              ],
-              "settings": {
-                "volume_multiple": 1.2,
-                "stop_atr": 1.5,
-                "target_atr": 1.8,
-                "min_net_rr": 1.0,
-                "min_target_cost_multiple": 3.0,
-                "sizing_mode": "fixed_risk",
-                "risk_per_trade": 2000.0,
-                "position_amount": 200000.0,
-                "fixed_shares": 1000,
-                "max_position_value": 700000.0
-              }
-            },
-            "position_value": 114000.0
-          },
-          {
-            "id": "2026-12-08_strategy_3_2303_125657_5",
-            "symbol": "2303",
-            "name": "聯電",
-            "signal": "BUY",
-            "direction": "做多",
-            "strategy": "strategy_3",
-            "strategy_name": "開盤區間 + 區間突破",
-            "strategy_votes": [
-              {
-                "key": "orb_breakout",
-                "name": "開盤區間突破",
-                "reason": "突破前15根開盤區間高點",
-                "age": 0,
-                "bar_hm": "12:55"
-              },
-              {
-                "key": "range_breakout",
-                "name": "區間高低突破",
-                "reason": "放量突破前20根區間高點",
-                "age": 0,
-                "bar_hm": "12:55"
-              }
-            ],
-            "entry_price": 88.6,
-            "stop_loss": 87.8,
-            "take_profit": 90.2,
-            "shares": 1000,
-            "entry_time": "12:56:57",
-            "entry_bar_hm": "12:55",
-            "status": "open",
-            "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
-            "expected_net_win": 1393.0,
-            "expected_net_loss": 1002.0,
-            "expected_cost": 207.0,
-            "net_rr": 1.39,
-            "risk_dist": 0.8,
-            "risk_pct": 0.903,
-            "plan_rr": 2.0,
-            "stop_basis": "最小幅度",
-            "be_trigger_r": 1.6,
-            "trail_gap_r": 1.0,
-            "lock_dist": 0.3,
-            "signal_bar_hm": "12:55",
-            "experiment_mode": "strategy_3",
-            "experiment_name": "開盤區間 + 區間突破",
-            "experiment_config": {
-              "name": "開盤區間 + 區間突破",
-              "indicators": [
-                "orb_breakout",
-                "range_breakout"
-              ],
-              "settings": {
-                "volume_multiple": 1.2,
-                "stop_atr": 1.5,
-                "target_atr": 1.8,
-                "min_net_rr": 1.0,
-                "min_target_cost_multiple": 3.0,
-                "sizing_mode": "fixed_risk",
-                "risk_per_trade": 2000.0,
-                "position_amount": 200000.0,
-                "fixed_shares": 1000,
-                "max_position_value": 700000.0
-              }
-            },
-            "position_value": 88600.0
-          }
-        ],
+        "open_positions": [],
         "trades": [
           {
             "id": "2026-12-08_strategy_3_2303_100856_1",
@@ -173491,7 +173262,7 @@
             "shares": 1000,
             "entry_time": "12:49:57",
             "entry_bar_hm": "12:48",
-            "status": "open",
+            "status": "closed",
             "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
             "expected_net_win": 2233.0,
             "expected_net_loss": 1759.0,
@@ -173526,7 +173297,18 @@
                 "max_position_value": 700000.0
               }
             },
-            "position_value": 114000.0
+            "position_value": 114000.0,
+            "exit_price": 114.0,
+            "exit_time": "13:25:00",
+            "exit_reason": "forced_close",
+            "pnl_gross": 0.0,
+            "cost_amount": 262.0,
+            "pnl_amount": -262.0,
+            "result": "loss",
+            "price_source": "bar_13:24_close",
+            "mfe_pct": 0.877,
+            "mae_pct": 0.439,
+            "final_stop": 112.5
           },
           {
             "id": "2026-12-08_strategy_3_2303_125657_5",
@@ -173558,7 +173340,7 @@
             "shares": 1000,
             "entry_time": "12:56:57",
             "entry_bar_hm": "12:55",
-            "status": "open",
+            "status": "closed",
             "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
             "expected_net_win": 1393.0,
             "expected_net_loss": 1002.0,
@@ -173593,7 +173375,18 @@
                 "max_position_value": 700000.0
               }
             },
-            "position_value": 88600.0
+            "position_value": 88600.0,
+            "exit_price": 88.6,
+            "exit_time": "13:25:00",
+            "exit_reason": "forced_close",
+            "pnl_gross": 0.0,
+            "cost_amount": 204.0,
+            "pnl_amount": -204.0,
+            "result": "loss",
+            "price_source": "bar_13:24_close",
+            "mfe_pct": 0.451,
+            "mae_pct": 0.226,
+            "final_stop": 87.8
           }
         ],
         "analysis_log": [
@@ -251521,11 +251314,11 @@
         ],
         "summary": {
           "entries": 5,
-          "closed": 3,
+          "closed": 5,
           "wins": 0,
           "win_rate": 0.0,
-          "net_pnl": -4476.0,
-          "cost": 776.0
+          "net_pnl": -4942.0,
+          "cost": 1242.0
         }
       },
       "strategy_4": {
@@ -407367,7 +407160,7 @@
       }
     }
   },
-  "settled_today": false,
+  "settled_today": true,
   "symbol_rules": {
     "2303": {
       "can_day_trade": true,
@@ -407436,11 +407229,11 @@
   },
   "capital": {
     "initial": 1000000.0,
-    "cash": 877046.0,
-    "locked": 110500.0,
-    "realized": -12454.0,
-    "unrealized": -754.0,
-    "equity": 986792.0,
+    "cash": 987292.0,
+    "locked": 0.0,
+    "realized": -12708.0,
+    "unrealized": 0.0,
+    "equity": 987292.0,
     "curve": [
       {
         "t": "09:00:00",
@@ -409513,6 +409306,14 @@
         "locked": 110500.0,
         "realized": -12454.0,
         "unrealized": -754.0
+      },
+      {
+        "t": "13:25:00",
+        "equity": 987292.0,
+        "cash": 987292.0,
+        "locked": 0.0,
+        "realized": -12708.0,
+        "unrealized": 0.0
       }
     ]
   },

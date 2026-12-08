@@ -149,11 +149,11 @@
             <div class="flex flex-wrap items-center gap-2 text-xs">
                 <div class="panel-raised rounded-lg px-3 py-2 border">
                     <span class="text-gray-500">狀態</span>
-                    <span class="text-[#00d68f] font-bold ml-1.5">盤中分析中 (13:24)</span>
+                    <span class="text-[#00d68f] font-bold ml-1.5">已收盤結算完成</span>
                 </div>
                 <div class="panel-raised rounded-lg px-3 py-2 border">
                     <span class="text-gray-500">更新</span>
-                    <span class="text-white mono ml-1.5">2026-12-08 13:24:58</span>
+                    <span class="text-white mono ml-1.5">2026-12-08 13:25:59</span>
                 </div>
                 <button type="button" onclick="downloadJSON()"
                     class="bg-[#0f1c33] hover:bg-[#152544] border border-[#4d8dff]/30 text-[#8db3ff] rounded-lg px-3 py-2 font-semibold transition cursor-pointer whitespace-nowrap">
@@ -194,8 +194,8 @@
                 <div class="text-xl font-bold text-[#f5b942] mono mt-1">9 筆</div>
             </div>
             <div class="panel border rounded-xl p-4">
-                <div class="text-[11px] text-gray-500">已實現損益（盤中）</div>
-                <div class="text-xl font-bold text-[#00d68f] mono mt-1">-$12,454</div>
+                <div class="text-[11px] text-gray-500">結算損益</div>
+                <div class="text-xl font-bold text-[#00d68f] mono mt-1">-$12,708</div>
             </div>
         </div>
 
@@ -305,13 +305,13 @@
         </div>
 
         <section class="panel border rounded-2xl p-5">
-            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-3"><div><h2 class="font-bold text-white text-base">目前持倉監控</h2><p class="text-[11px] text-gray-500 mt-1">策略每輪以分 K 高低價檢查停利／停損；浮動損益為未扣費稅估值。<span id="open-position-freshness" class="ml-1"></span></p></div><span class="text-[11px] text-gray-500">正式策略模擬持倉 · <b id="open-position-count">1</b> 檔</span></div>
-            <div class="analysis-table-wrap overflow-x-auto"><table class="w-full text-left text-xs"><thead><tr class="text-gray-500 border-b border-white/5"><th class="py-2 px-3">標的</th><th>方向</th><th>進場策略</th><th>進場時間</th><th>進場價</th><th>最新價</th><th>浮動損益</th><th>停損</th><th>停利</th><th>目標進度</th></tr></thead><tbody id="open-position-tbody"><tr><td class="py-2 px-3 whitespace-nowrap">2344 華邦電</td><td>放空</td><td>VWAP 動能突破 + EMA 快慢線動能</td><td class="mono">11:53:57</td><td class="mono">110.5</td><td class="mono">111.0</td><td class="mono text-[#00d68f]">-500<span class="block text-[10px] text-gray-500">未扣費稅</span></td><td class="mono text-[#00d68f]">112.0</td><td class="mono text-[#ff5470]">107.5</td><td class="mono">-17%</td></tr></tbody></table></div>
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-3"><div><h2 class="font-bold text-white text-base">目前持倉監控</h2><p class="text-[11px] text-gray-500 mt-1">策略每輪以分 K 高低價檢查停利／停損；浮動損益為未扣費稅估值。<span id="open-position-freshness" class="ml-1"></span></p></div><span class="text-[11px] text-gray-500">正式策略模擬持倉 · <b id="open-position-count">0</b> 檔</span></div>
+            <div class="analysis-table-wrap overflow-x-auto"><table class="w-full text-left text-xs"><thead><tr class="text-gray-500 border-b border-white/5"><th class="py-2 px-3">標的</th><th>方向</th><th>進場策略</th><th>進場時間</th><th>進場價</th><th>最新價</th><th>浮動損益</th><th>停損</th><th>停利</th><th>目標進度</th></tr></thead><tbody id="open-position-tbody"><tr><td colspan="10" class="py-4 text-center text-gray-500">目前沒有持倉</td></tr></tbody></table></div>
         </section>
 
         <section class="panel border rounded-2xl p-5">
             <h2 class="font-bold text-white text-base mb-1">正式策略績效</h2><p class="text-[11px] text-gray-500 mb-3">已平倉損益已扣手續費與稅；未實現損益尚未扣費稅。</p>
-            <div class="analysis-table-wrap overflow-x-auto"><table class="w-full text-left text-xs"><thead><tr class="text-gray-500 border-b border-white/5"><th class="py-2 px-3">策略組合</th><th>進場</th><th>已平倉</th><th>持倉</th><th>勝率</th><th>已實現淨損益</th><th>未實現損益</th></tr></thead><tbody id="strategy-stat-tbody"><tr><td>EMA 趨勢回檔 + KD 順勢交叉</td><td>2</td><td>2</td><td>0</td><td>0.0%</td><td>-3,150</td><td>+0</td></tr><tr><td>VWAP 動能突破 + EMA 快慢線動能</td><td>1</td><td>0</td><td>1</td><td>-</td><td>+0</td><td>-500</td></tr><tr><td>區間高低突破 + EMA 快慢線動能</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,056</td><td>+0</td></tr><tr><td>EMA 趨勢回檔 + 區間高低突破</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,503</td><td>+0</td></tr><tr><td>VWAP 動能突破 + EMA 趨勢回檔 + KD 順勢交叉</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,514</td><td>+0</td></tr><tr><td>EMA 趨勢回檔 + MACD 量能確認 + 開盤區間突破 + 區間高低突破</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,629</td><td>+0</td></tr><tr><td>開盤區間突破 + EMA 趨勢回檔</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,757</td><td>+0</td></tr><tr><td>MACD 量能確認 + EMA 趨勢回檔</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,845</td><td>+0</td></tr></tbody></table></div>
+            <div class="analysis-table-wrap overflow-x-auto"><table class="w-full text-left text-xs"><thead><tr class="text-gray-500 border-b border-white/5"><th class="py-2 px-3">策略組合</th><th>進場</th><th>已平倉</th><th>持倉</th><th>勝率</th><th>已實現淨損益</th><th>未實現損益</th></tr></thead><tbody id="strategy-stat-tbody"><tr><td>EMA 趨勢回檔 + KD 順勢交叉</td><td>2</td><td>2</td><td>0</td><td>0.0%</td><td>-3,150</td><td>+0</td></tr><tr><td>VWAP 動能突破 + EMA 快慢線動能</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-254</td><td>+0</td></tr><tr><td>區間高低突破 + EMA 快慢線動能</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,056</td><td>+0</td></tr><tr><td>EMA 趨勢回檔 + 區間高低突破</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,503</td><td>+0</td></tr><tr><td>VWAP 動能突破 + EMA 趨勢回檔 + KD 順勢交叉</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,514</td><td>+0</td></tr><tr><td>EMA 趨勢回檔 + MACD 量能確認 + 開盤區間突破 + 區間高低突破</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,629</td><td>+0</td></tr><tr><td>開盤區間突破 + EMA 趨勢回檔</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,757</td><td>+0</td></tr><tr><td>MACD 量能確認 + EMA 趨勢回檔</td><td>1</td><td>1</td><td>0</td><td>0.0%</td><td>-1,845</td><td>+0</td></tr></tbody></table></div>
         </section>
 
         <section class="panel border rounded-2xl p-5">
@@ -638,7 +638,7 @@
                     <h2 class="font-bold text-white text-base">今日已平倉明細</h2>
                     <p class="text-[11px] text-gray-500 mt-0.5">已觸及停利 / 停損 / 保本停損的單筆會即時列出（已扣手續費與證交稅）；未平倉部位在下方「目前持倉監控」，13:25 統一強平結算</p>
                 </div>
-                <span class="text-[11px] text-[#f5b942] font-semibold whitespace-nowrap">盤中即時</span>
+                <span class="text-[11px] text-[#f5b942] font-semibold whitespace-nowrap">已結算</span>
             </div>
 
             <!-- 桌面版：表格 -->
@@ -732,6 +732,17 @@
                 <td class="py-2 px-3"><span class="sig-badge sig-short">❌ 虧損</span></td>
                 <td class="py-2 px-3 mono text-[#00d68f] font-bold whitespace-nowrap">-$1,056</td>
                 <td class="py-2 px-3 text-gray-400 text-xs">🛑 觸及停損</td>
+            </tr>
+            
+            <tr class="hover:bg-white/[0.02]">
+                <td class="py-2 px-3 font-bold text-white whitespace-nowrap">2344 <span class="text-gray-400 font-normal">華邦電</span></td>
+                <td class="py-2 px-3 font-semibold whitespace-nowrap">SHORT</td>
+                <td class="py-2 px-3 text-[#8db3ff]">VWAP 動能突破 + EMA 快慢線動能</td>
+                <td class="py-2 px-3 mono whitespace-nowrap">110.5</td>
+                <td class="py-2 px-3 mono whitespace-nowrap">110.5</td>
+                <td class="py-2 px-3"><span class="sig-badge sig-short">❌ 虧損</span></td>
+                <td class="py-2 px-3 mono text-[#00d68f] font-bold whitespace-nowrap">-$254</td>
+                <td class="py-2 px-3 text-gray-400 text-xs">⏱ 收盤強制平倉</td>
             </tr>
             
             <tr class="hover:bg-white/[0.02]">
@@ -829,6 +840,17 @@
             
             <div class="data-card">
                 <div class="flex items-center justify-between mb-2">
+                    <span class="font-bold text-white text-sm">2344　<span class="text-gray-400 font-normal text-xs">華邦電</span> <span class="text-gray-400 font-normal text-xs">SHORT</span></span>
+                    <span class="sig-badge sig-short">❌ 虧損</span>
+                </div>
+                <div class="data-row"><span class="dlabel">進場 → 出場</span><span class="dvalue mono">110.5 → 110.5</span></div>
+                <div class="data-row"><span class="dlabel">進場策略</span><span class="dvalue">VWAP 動能突破 + EMA 快慢線動能</span></div>
+                <div class="data-row"><span class="dlabel">淨損益</span><span class="dvalue mono text-[#00d68f] font-bold">-$254</span></div>
+                <div class="data-row"><span class="dlabel">出場原因</span><span class="dvalue text-xs">⏱ 收盤強制平倉</span></div>
+            </div>
+            
+            <div class="data-card">
+                <div class="flex items-center justify-between mb-2">
                     <span class="font-bold text-white text-sm">1815　<span class="text-gray-400 font-normal text-xs">富喬</span> <span class="text-gray-400 font-normal text-xs">SHORT</span></span>
                     <span class="sig-badge sig-short">❌ 虧損</span>
                 </div>
@@ -875,10 +897,10 @@
 
         // 本次看板的完整原始資料，供右上角「下載 JSON / 下載 CSV」按鈕使用
         const EXPORT_DATA = {
-  "generated_at": "2026-12-08 13:24:58",
-  "settled": false,
+  "generated_at": "2026-12-08 13:25:59",
+  "settled": true,
   "today_str": "2026-12-08",
-  "status_text": "盤中分析中 (13:24)",
+  "status_text": "已收盤結算完成",
   "active_model": "純技術指標（本地策略）",
   "total_signals": 9,
   "wave1_stocks": [
@@ -12420,39 +12442,39 @@
   "live_quotes": {
     "2303": {
       "price": 88.6,
-      "updated_at": "13:24:57"
+      "updated_at": "13:30:00"
     },
     "1802": {
-      "price": 58.7,
-      "updated_at": "13:24:57"
+      "price": 58.6,
+      "updated_at": "13:30:00"
     },
     "2409": {
-      "price": 24.8,
-      "updated_at": "13:24:57"
+      "price": 24.85,
+      "updated_at": "13:30:00"
     },
     "2344": {
-      "price": 111,
-      "updated_at": "13:24:57"
+      "price": 110.5,
+      "updated_at": "13:30:00"
     },
     "2355": {
-      "price": 67.4,
-      "updated_at": "13:24:57"
+      "price": 67.3,
+      "updated_at": "13:30:00"
     },
     "3105": {
       "price": 578,
-      "updated_at": "10:29:56"
+      "updated_at": "13:30:00"
     },
     "3481": {
       "price": 34.25,
-      "updated_at": "13:24:57"
+      "updated_at": "13:30:00"
     },
     "1303": {
-      "price": 233.5,
-      "updated_at": "13:24:57"
+      "price": 233,
+      "updated_at": "13:30:00"
     },
     "1815": {
       "price": 114,
-      "updated_at": "13:24:57"
+      "updated_at": "13:30:00"
     }
   },
   "settle_records": [
@@ -12604,6 +12626,27 @@
       "settle_status": "settled"
     },
     {
+      "symbol": "2344",
+      "name": "華邦電",
+      "signal": "SHORT",
+      "direction": "放空",
+      "strategy": "VWAP 動能突破 + EMA 快慢線動能",
+      "shares": 1000,
+      "position_value": 110500.0,
+      "entry_time": "11:53:57",
+      "exit_time": "13:25:00",
+      "entry_price": 110.5,
+      "exit_price": 110.5,
+      "stop_loss": 112.0,
+      "take_profit": 107.5,
+      "result": "loss",
+      "pnl_amount": -254.0,
+      "pnl_gross": -0.0,
+      "cost_amount": 254.0,
+      "exit_reason": "forced_close",
+      "settle_status": "settled"
+    },
+    {
       "symbol": "1815",
       "name": "富喬",
       "signal": "SHORT",
@@ -12625,57 +12668,7 @@
       "settle_status": "settled"
     }
   ],
-  "open_positions": [
-    {
-      "id": "2026-12-08_2344_115357",
-      "symbol": "2344",
-      "name": "華邦電",
-      "signal": "SHORT",
-      "direction": "放空",
-      "strategy": "",
-      "strategy_name": "VWAP 動能突破 + EMA 快慢線動能",
-      "strategy_votes": [
-        {
-          "key": "vwap_momentum",
-          "name": "VWAP 動能突破",
-          "reason": "跌回 VWAP 與 EMA20 下方，量能確認",
-          "age": 0,
-          "bar_hm": "11:52"
-        },
-        {
-          "key": "ema_momentum",
-          "name": "EMA 快慢線動能",
-          "reason": "EMA9 下穿 EMA20 且位於 VWAP 下方",
-          "age": 0,
-          "bar_hm": "11:52"
-        }
-      ],
-      "entry_price": 110.5,
-      "stop_loss": 112.0,
-      "take_profit": 107.5,
-      "shares": 1000,
-      "entry_time": "11:53:57",
-      "entry_bar_hm": "11:52",
-      "status": "open",
-      "reason": "VWAP 動能突破：跌回 VWAP 與 EMA20 下方，量能確認；EMA9 下穿 EMA20 且位於 VWAP 下方",
-      "expected_net_win": 2747.0,
-      "expected_net_loss": 1755.0,
-      "expected_cost": 253.0,
-      "net_rr": 1.57,
-      "risk_dist": 1.5,
-      "risk_pct": 1.357,
-      "plan_rr": 2.0,
-      "stop_basis": "結構",
-      "be_trigger_r": 1.6,
-      "trail_gap_r": 1.0,
-      "lock_dist": 0.5,
-      "signal_bar_hm": "11:52",
-      "position_value": 110500.0,
-      "current_stop": 112.0,
-      "stop_moved": false,
-      "mfe_pct": 1.81
-    }
-  ],
+  "open_positions": [],
   "strategy_trades": [
     {
       "id": "2026-12-08_2409_100856",
@@ -13141,7 +13134,7 @@
       "shares": 1000,
       "entry_time": "11:53:57",
       "entry_bar_hm": "11:52",
-      "status": "open",
+      "status": "closed",
       "reason": "VWAP 動能突破：跌回 VWAP 與 EMA20 下方，量能確認；EMA9 下穿 EMA20 且位於 VWAP 下方",
       "expected_net_win": 2747.0,
       "expected_net_loss": 1755.0,
@@ -13155,7 +13148,20 @@
       "trail_gap_r": 1.0,
       "lock_dist": 0.5,
       "signal_bar_hm": "11:52",
-      "position_value": 110500.0
+      "position_value": 110500.0,
+      "current_stop": 112.0,
+      "stop_moved": false,
+      "mfe_pct": 1.81,
+      "exit_price": 110.5,
+      "exit_time": "13:25:00",
+      "exit_reason": "forced_close",
+      "pnl_gross": -0.0,
+      "cost_amount": 254.0,
+      "pnl_amount": -254.0,
+      "result": "loss",
+      "price_source": "bar_13:24_close",
+      "mae_pct": 0.905,
+      "final_stop": 112.0
     },
     {
       "id": "2026-12-08_1815_122057",
@@ -90739,75 +90745,7 @@
             }
           ]
         },
-        "open_positions": [
-          {
-            "id": "2026-12-08_strategy_2_3481_124857_4",
-            "symbol": "3481",
-            "name": "群創",
-            "signal": "BUY",
-            "direction": "做多",
-            "strategy": "strategy_2",
-            "strategy_name": "EMA 回檔 + KD 趨勢確認",
-            "strategy_votes": [
-              {
-                "key": "ema_pullback",
-                "name": "EMA 趨勢回檔",
-                "reason": "多頭排列中回測 EMA9 後收復",
-                "age": 0,
-                "bar_hm": "12:47"
-              },
-              {
-                "key": "stochastic_trend",
-                "name": "KD 順勢交叉",
-                "reason": "KD 向上交叉並符合多頭趨勢",
-                "age": 0,
-                "bar_hm": "12:47"
-              }
-            ],
-            "entry_price": 34.2,
-            "stop_loss": 33.9,
-            "take_profit": 34.7,
-            "shares": 5000,
-            "entry_time": "12:48:57",
-            "entry_bar_hm": "12:47",
-            "status": "open",
-            "reason": "EMA 回檔 + KD 趨勢確認：多頭排列中回測 EMA9 後收復；KD 向上交叉並符合多頭趨勢",
-            "expected_net_win": 2102.0,
-            "expected_net_loss": 1890.0,
-            "expected_cost": 398.0,
-            "net_rr": 1.11,
-            "risk_dist": 0.3,
-            "risk_pct": 0.877,
-            "plan_rr": 1.67,
-            "stop_basis": "最小幅度；停利收斂至當日極值",
-            "be_trigger_r": 1.6,
-            "trail_gap_r": 1.0,
-            "lock_dist": 0.15,
-            "signal_bar_hm": "12:47",
-            "experiment_mode": "strategy_2",
-            "experiment_name": "EMA 回檔 + KD 趨勢確認",
-            "experiment_config": {
-              "name": "EMA 回檔 + KD 趨勢確認",
-              "indicators": [
-                "ema_pullback",
-                "stochastic_trend"
-              ],
-              "settings": {
-                "volume_multiple": 1.2,
-                "stop_atr": 1.5,
-                "target_atr": 1.8,
-                "min_net_rr": 1.0,
-                "min_target_cost_multiple": 3.0,
-                "sizing_mode": "fixed_risk",
-                "risk_per_trade": 2000.0,
-                "position_amount": 200000.0,
-                "fixed_shares": 1000,
-                "max_position_value": 700000.0
-              }
-            },
-            "position_value": 171000.0
-          }
-        ],
+        "open_positions": [],
         "trades": [
           {
             "id": "2026-12-08_strategy_2_3481_105056_1",
@@ -91073,7 +91011,7 @@
             "shares": 5000,
             "entry_time": "12:48:57",
             "entry_bar_hm": "12:47",
-            "status": "open",
+            "status": "closed",
             "reason": "EMA 回檔 + KD 趨勢確認：多頭排列中回測 EMA9 後收復；KD 向上交叉並符合多頭趨勢",
             "expected_net_win": 2102.0,
             "expected_net_loss": 1890.0,
@@ -91108,7 +91046,18 @@
                 "max_position_value": 700000.0
               }
             },
-            "position_value": 171000.0
+            "position_value": 171000.0,
+            "exit_price": 34.25,
+            "exit_time": "13:25:00",
+            "exit_reason": "forced_close",
+            "pnl_gross": 250.0,
+            "cost_amount": 393.0,
+            "pnl_amount": -143.0,
+            "result": "loss",
+            "price_source": "bar_13:24_close",
+            "mfe_pct": 0.731,
+            "mae_pct": 0.146,
+            "final_stop": 33.9
           }
         ],
         "analysis_log": [
@@ -174125,11 +174074,11 @@
         ],
         "summary": {
           "entries": 4,
-          "closed": 3,
+          "closed": 4,
           "wins": 0,
           "win_rate": 0.0,
-          "net_pnl": -4664.0,
-          "cost": 964.0
+          "net_pnl": -4807.0,
+          "cost": 1357.0
         }
       },
       "strategy_3": {
@@ -174236,142 +174185,7 @@
             }
           ]
         },
-        "open_positions": [
-          {
-            "id": "2026-12-08_strategy_3_1815_124957_4",
-            "symbol": "1815",
-            "name": "富喬",
-            "signal": "BUY",
-            "direction": "做多",
-            "strategy": "strategy_3",
-            "strategy_name": "開盤區間 + 區間突破",
-            "strategy_votes": [
-              {
-                "key": "orb_breakout",
-                "name": "開盤區間突破",
-                "reason": "突破前15根開盤區間高點",
-                "age": 0,
-                "bar_hm": "12:48"
-              },
-              {
-                "key": "range_breakout",
-                "name": "區間高低突破",
-                "reason": "放量突破前20根區間高點",
-                "age": 0,
-                "bar_hm": "12:48"
-              }
-            ],
-            "entry_price": 114.0,
-            "stop_loss": 112.5,
-            "take_profit": 116.5,
-            "shares": 1000,
-            "entry_time": "12:49:57",
-            "entry_bar_hm": "12:48",
-            "status": "open",
-            "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
-            "expected_net_win": 2233.0,
-            "expected_net_loss": 1759.0,
-            "expected_cost": 267.0,
-            "net_rr": 1.27,
-            "risk_dist": 1.5,
-            "risk_pct": 1.316,
-            "plan_rr": 1.67,
-            "stop_basis": "結構；停利收斂至當日極值",
-            "be_trigger_r": 1.6,
-            "trail_gap_r": 1.0,
-            "lock_dist": 0.5,
-            "signal_bar_hm": "12:48",
-            "experiment_mode": "strategy_3",
-            "experiment_name": "開盤區間 + 區間突破",
-            "experiment_config": {
-              "name": "開盤區間 + 區間突破",
-              "indicators": [
-                "orb_breakout",
-                "range_breakout"
-              ],
-              "settings": {
-                "volume_multiple": 1.2,
-                "stop_atr": 1.5,
-                "target_atr": 1.8,
-                "min_net_rr": 1.0,
-                "min_target_cost_multiple": 3.0,
-                "sizing_mode": "fixed_risk",
-                "risk_per_trade": 2000.0,
-                "position_amount": 200000.0,
-                "fixed_shares": 1000,
-                "max_position_value": 700000.0
-              }
-            },
-            "position_value": 114000.0
-          },
-          {
-            "id": "2026-12-08_strategy_3_2303_125657_5",
-            "symbol": "2303",
-            "name": "聯電",
-            "signal": "BUY",
-            "direction": "做多",
-            "strategy": "strategy_3",
-            "strategy_name": "開盤區間 + 區間突破",
-            "strategy_votes": [
-              {
-                "key": "orb_breakout",
-                "name": "開盤區間突破",
-                "reason": "突破前15根開盤區間高點",
-                "age": 0,
-                "bar_hm": "12:55"
-              },
-              {
-                "key": "range_breakout",
-                "name": "區間高低突破",
-                "reason": "放量突破前20根區間高點",
-                "age": 0,
-                "bar_hm": "12:55"
-              }
-            ],
-            "entry_price": 88.6,
-            "stop_loss": 87.8,
-            "take_profit": 90.2,
-            "shares": 1000,
-            "entry_time": "12:56:57",
-            "entry_bar_hm": "12:55",
-            "status": "open",
-            "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
-            "expected_net_win": 1393.0,
-            "expected_net_loss": 1002.0,
-            "expected_cost": 207.0,
-            "net_rr": 1.39,
-            "risk_dist": 0.8,
-            "risk_pct": 0.903,
-            "plan_rr": 2.0,
-            "stop_basis": "最小幅度",
-            "be_trigger_r": 1.6,
-            "trail_gap_r": 1.0,
-            "lock_dist": 0.3,
-            "signal_bar_hm": "12:55",
-            "experiment_mode": "strategy_3",
-            "experiment_name": "開盤區間 + 區間突破",
-            "experiment_config": {
-              "name": "開盤區間 + 區間突破",
-              "indicators": [
-                "orb_breakout",
-                "range_breakout"
-              ],
-              "settings": {
-                "volume_multiple": 1.2,
-                "stop_atr": 1.5,
-                "target_atr": 1.8,
-                "min_net_rr": 1.0,
-                "min_target_cost_multiple": 3.0,
-                "sizing_mode": "fixed_risk",
-                "risk_per_trade": 2000.0,
-                "position_amount": 200000.0,
-                "fixed_shares": 1000,
-                "max_position_value": 700000.0
-              }
-            },
-            "position_value": 88600.0
-          }
-        ],
+        "open_positions": [],
         "trades": [
           {
             "id": "2026-12-08_strategy_3_2303_100856_1",
@@ -174637,7 +174451,7 @@
             "shares": 1000,
             "entry_time": "12:49:57",
             "entry_bar_hm": "12:48",
-            "status": "open",
+            "status": "closed",
             "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
             "expected_net_win": 2233.0,
             "expected_net_loss": 1759.0,
@@ -174672,7 +174486,18 @@
                 "max_position_value": 700000.0
               }
             },
-            "position_value": 114000.0
+            "position_value": 114000.0,
+            "exit_price": 114.0,
+            "exit_time": "13:25:00",
+            "exit_reason": "forced_close",
+            "pnl_gross": 0.0,
+            "cost_amount": 262.0,
+            "pnl_amount": -262.0,
+            "result": "loss",
+            "price_source": "bar_13:24_close",
+            "mfe_pct": 0.877,
+            "mae_pct": 0.439,
+            "final_stop": 112.5
           },
           {
             "id": "2026-12-08_strategy_3_2303_125657_5",
@@ -174704,7 +174529,7 @@
             "shares": 1000,
             "entry_time": "12:56:57",
             "entry_bar_hm": "12:55",
-            "status": "open",
+            "status": "closed",
             "reason": "開盤區間 + 區間突破：突破前15根開盤區間高點；放量突破前20根區間高點",
             "expected_net_win": 1393.0,
             "expected_net_loss": 1002.0,
@@ -174739,7 +174564,18 @@
                 "max_position_value": 700000.0
               }
             },
-            "position_value": 88600.0
+            "position_value": 88600.0,
+            "exit_price": 88.6,
+            "exit_time": "13:25:00",
+            "exit_reason": "forced_close",
+            "pnl_gross": 0.0,
+            "cost_amount": 204.0,
+            "pnl_amount": -204.0,
+            "result": "loss",
+            "price_source": "bar_13:24_close",
+            "mfe_pct": 0.451,
+            "mae_pct": 0.226,
+            "final_stop": 87.8
           }
         ],
         "analysis_log": [
@@ -252667,11 +252503,11 @@
         ],
         "summary": {
           "entries": 5,
-          "closed": 3,
+          "closed": 5,
           "wins": 0,
           "win_rate": 0.0,
-          "net_pnl": -4476.0,
-          "cost": 776.0
+          "net_pnl": -4942.0,
+          "cost": 1242.0
         }
       },
       "strategy_4": {
@@ -408515,11 +408351,11 @@
   },
   "capital": {
     "initial": 1000000.0,
-    "cash": 877046.0,
-    "locked": 110500.0,
-    "realized": -12454.0,
-    "unrealized": -754.0,
-    "equity": 986792.0,
+    "cash": 987292.0,
+    "locked": 0.0,
+    "realized": -12708.0,
+    "unrealized": 0.0,
+    "equity": 987292.0,
     "curve": [
       {
         "t": "09:00:00",
@@ -410592,6 +410428,14 @@
         "locked": 110500.0,
         "realized": -12454.0,
         "unrealized": -754.0
+      },
+      {
+        "t": "13:25:00",
+        "equity": 987292.0,
+        "cash": 987292.0,
+        "locked": 0.0,
+        "realized": -12708.0,
+        "unrealized": 0.0
       }
     ]
   },
@@ -411183,6 +411027,20 @@
       "cost": 2461.0,
       "max_locked": 612500.0,
       "low_equity": 991188.0
+    },
+    {
+      "date": "2026-12-08",
+      "initial": 1000000.0,
+      "final": 987292.0,
+      "pnl": -12708.0,
+      "pnl_pct": -1.271,
+      "entries": 9,
+      "closed": 9,
+      "wins": 0,
+      "win_rate": 0.0,
+      "cost": 2408.0,
+      "max_locked": 411900.0,
+      "low_equity": 986792.0
     }
   ]
 };
